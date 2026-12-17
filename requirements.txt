@@ -1,0 +1,4 @@
+tenseal==0.3.18
+scikit-learn==1.9.1
+numpy
+scipy
